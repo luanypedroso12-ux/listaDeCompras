@@ -1,0 +1,170 @@
+:root {
+  --bg: #f9fafb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #2563eb;
+  --primary-dark: #d81d1d;
+  --danger: #dc2626;
+  --border: #b50a8a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color:#ffc2d6;
+  color: var(--text);
+}
+
+.app-shell {
+  width: min(980px, calc(100% - 2rem));
+  margin: 2rem auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.75rem);
+}
+
+p {
+  margin: 0.75rem auto 0;
+  color: var(--muted);
+  max-width: 34rem;
+}
+
+.card {
+  background-image: linear-gradient(180deg, #ffffff 0%, #ffc2d6 50%, #ef476f 100%), url("flor.jpg");
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  box-shadow: 0 20px 60px rgba(15, 23, 42, 0.06);
+  /* gradient applied above; image kept as second layer */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.item-form {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 120px auto;
+  align-items: end;
+}
+
+.field-group {
+  display: grid;
+  gap: 0.35rem;
+}
+
+label {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.85rem;
+  font-size: 1rem;
+  color: var(--text);
+  background: #f8fafc;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.btn {
+  border: none;
+  border-radius: 0.85rem;
+  padding: 0.95rem 1.15rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  color: white;
+  background: var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  color: var(--text);
+  background: #f3f4f6;
+}
+
+.toolbar {
+  margin: 1.5rem 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.shopping-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.shopping-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: #f8fafc;
+}
+ 
+
+.item-info strong {
+  font-size: 1rem;
+}
+
+.item-info span {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.remove-button {
+  padding: 0.65rem 0.8rem;
+  color: white;
+  background: var(--danger);
+}
+
+@media (max-width: 680px) {
+  .item-form {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

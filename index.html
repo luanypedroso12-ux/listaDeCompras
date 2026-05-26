@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Compras</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>Lista de Compras</h1>
+      <p>Adicione, remova e salve seus itens usando o localStorage do navegador.</p>
+    </header>
+
+    <section class="card">
+      <form id="addItemForm" class="item-form">
+        <div class="field-group">
+          <label for="itemName">Item</label>
+          <input id="itemName" name="itemName" type="text" placeholder="Ex: Leite" required />
+        </div>
+        <div class="field-group">
+          <label for="itemQuantity">Quantidade</label>
+          <input id="itemQuantity" name="itemQuantity" type="number" min="1" value="1" required />
+        </div>
+        <button type="submit" class="btn btn-primary">Adicionar</button>
+      </form>
+
+      <div class="toolbar">
+        <span id="savedCount">0 itens salvos</span>
+        <button id="clearAllButton" class="btn btn-secondary">Limpar Tudo</button>
+      </div>
+
+      <ul id="shoppingList" class="shopping-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
