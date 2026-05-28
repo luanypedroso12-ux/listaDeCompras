@@ -26,7 +26,7 @@ function createItemElement(item) {
 
   const info = document.createElement('div');
   info.className = 'item-info';
-  info.innerHTML = `<strong>${item.name}</strong><span>Quantidade: ${item.quantity}</span>`;
+  info.innerHTML = `<strong>${item.name}</strong><span> Quantidade: ${item.quantity}</span>`;
 
   const removeButton = document.createElement('button');
   removeButton.className = 'btn remove-button';
